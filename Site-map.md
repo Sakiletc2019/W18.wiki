@@ -6,8 +6,8 @@ This sitemap helps you quickly navigate to every section of the project document
 ---
 
 ## 🏠 Home
-- [Introduction](./Home.md)
-- [Project Overview](./Home.md#project-overview)
+- [Introduction](./Home)
+- [Project Overview](./Project-overview)
 - [Architecture Summary](./Architecture)
 
 ---
@@ -45,9 +45,7 @@ This sitemap helps you quickly navigate to every section of the project document
 ## 🌟 Community & Contribution
 
 - [Contribution Guide](./Contributing.md)
-- [License](./License.md)
-- [Contact](./Contact.md)
-- [Sakil Akhtar (Creator)](https://github.com/sakil-akhtar)
+- [License](./License.md)- [Sakil Akhtar (Creator)](https://github.com/sakil-akhtar)
 
 ---
 
