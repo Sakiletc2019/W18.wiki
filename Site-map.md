@@ -1,44 +1,15 @@
 # 🗺️ W18 Execution Engine — Wiki Sitemap
 
-Welcome to the **W18 TypeScript Execution Engine** Wiki!  
 This sitemap helps you quickly navigate to every section of the project documentation.
 
 ---
 
-## 🏠 Home
-- [Introduction](./Home)
-- [Project Overview](./Project-overview)
-- [Architecture Summary](./Architecture)
-
----
-
-## 📚 Documentation
-
-- [Getting Started](./Getting-Started.md)
-- [How W18 Works](./How-W18-Works.md)
-- [Installation Guide](./Installation.md)
-- [Execution Flow](./Execution-Flow.md)
-- [Deno Version Guide](./Deno-Version.md)
-- [Chromium Integration (C++)](./Chromium-Integration.md)
-
----
-
-## 🔍 Technical Details
-
-- [TypeScript Engine Design](./Engine-Design.md)
-- [HTML Parser & Integration](./HTML-Parser.md)
-- [Bytecode / JIT Compilation](./JIT-and-Bytecode.md)
-- [Memory Management](./Memory.md)
-- [Security Sandbox](./Security.md)
-
----
-
-## 🚧 Issues & Development
-
-- [Current Issues](./issues.md)
-- [Solved Issues](./issues.md#solved-issues)
-- [Roadmap](./Roadmap.md)
-- [Changelog](./Changelog.md)
+- [🏠 Home](./Home)
+- [Architecture](./Architecture)
+- [Features](./Features)
+- [Goals](./Goals)
+- [🚧 Issues](./issues.md)
+- [License](./License)
 
 ---
 
