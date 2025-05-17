@@ -24,8 +24,6 @@
 ## Site map 🗺 
 This sitemap helps you quickly navigate to every section of the project documentation.
 
----
-
 - [🏠 Home](./Home)
 - [Architecture](./Architecture)
 - [Features](./Features)
