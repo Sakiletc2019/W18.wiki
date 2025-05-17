@@ -17,4 +17,4 @@ This sitemap helps you quickly navigate to every section of the project document
 
 📅 **Last Updated**: 18 May 2025  
 ✍️ **Author**: Sakil Akhtar  
-📌 **Repo**: [github.com/Sakiletc2019/w18-typescript-execution-engine](https://github.com/Sakiletc2019/w18-typescript-execution-engine)
+📌 **Repo**: [github.com/Sakiletc2019/W18](https://github.com/Sakiletc2019/W18)
