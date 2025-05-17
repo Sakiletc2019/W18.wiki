@@ -8,7 +8,7 @@ This sitemap helps you quickly navigate to every section of the project document
 ## 🏠 Home
 - [Introduction](./Home.md)
 - [Project Overview](./Home.md#project-overview)
-- [Architecture Summary](./Home.md#architecture)
+- [Architecture Summary](./Architecture)
 
 ---
 
