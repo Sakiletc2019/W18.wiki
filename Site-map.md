@@ -9,7 +9,7 @@ This sitemap helps you quickly navigate to every section of the project document
 - [Features](./Features)
 - [Chromium Integration](./Chromium_Integration)
 - [Goals](./Goals)
-- [Issues](./issues.md)
+- [Issues](./Issues)
 - [Licenses](./Licenses)
 
 ---
