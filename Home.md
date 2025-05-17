@@ -35,7 +35,6 @@ This sitemap helps you quickly navigate to every section of the project document
 - [Licenses](./Licenses)
 
 ---
----
 ## 🧑‍💻 Author
 
 **Sakil Akhtar** 
