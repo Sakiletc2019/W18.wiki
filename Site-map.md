@@ -7,7 +7,7 @@ This sitemap helps you quickly navigate to every section of the project document
 - [🏠 Home](./Home)
 - [Architecture](./Architecture)
 - [Features](./Features)
-- [Chromium Integration](./Chromium_Integration)
+- [Chromium Integration](./Chromium-Integration)
 - [Goals](./Goals)
 - [Issues](./Issues)
 - [Licenses](./Licenses)
