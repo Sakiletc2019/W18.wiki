@@ -21,8 +21,20 @@
 - **Next Release**: Chromium build with W18 Engine to be published soon.
 
 ---
-## Site map
-- **
+## Site map 🗺 
+This sitemap helps you quickly navigate to every section of the project documentation.
+
+---
+
+- [🏠 Home](./Home)
+- [Architecture](./Architecture)
+- [Features](./Features)
+- [Chromium Integration](./Chromium-Integration)
+- [Goals](./Goals)
+- [Issues](./Issues)
+- [Licenses](./Licenses)
+
+---
 ---
 ## 🧑‍💻 Author
 
