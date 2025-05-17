@@ -2,7 +2,7 @@
 
 MIT License
 
-Copyright (c) 2025  
+©️ Copyright (c) 2025  
 **Sakil Akhtar**
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
